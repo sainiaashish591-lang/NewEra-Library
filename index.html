@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Era Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>📚 New Era Library</h1>
+<p>Welcome to our digital library system</p>
+
+<div class="container">
+
+  <!-- STUDENT LOGIN -->
+  <h2>👨‍🎓 Student Login</h2>
+  <input type="email" id="studentUser" placeholder="Enter Email">
+  <input type="password" id="studentPass" placeholder="Enter Password">
+  <button onclick="studentLogin()">Login</button>
+
+  <hr>
+
+  <!-- ADMIN LOGIN -->
+  <h2>🛠️ Admin Login</h2>
+  <input type="email" id="adminUser" placeholder="Enter Admin Email">
+  <input type="password" id="adminPass" placeholder="Enter Password">
+  <button onclick="adminLogin()">Login</button>
+
+  <p id="message"></p>
+
+</div>
+
+<!-- IMPORTANT: module type -->
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
